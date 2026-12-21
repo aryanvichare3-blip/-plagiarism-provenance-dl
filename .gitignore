@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+
+# Database
+data/sqlite/*.db
+
+# AI models and vector database
+data/chroma/
+data/hf_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
+
+# Logs
+*.log
