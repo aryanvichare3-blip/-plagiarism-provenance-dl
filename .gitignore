@@ -1,11 +1,17 @@
-# Python
+# Python & virtual environments
 .venv/
 __pycache__/
 *.pyc
+*.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Environment
+# Environment & secrets
 .env
+.env.local
+.env.*.local
 
 # Database
 data/sqlite/*.db
@@ -14,12 +20,17 @@ data/sqlite/*.db
 data/chroma/
 data/hf_cache/
 
-# Node
+# Node / Frontend
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
 
-# Editor
+# Editor / OS
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+

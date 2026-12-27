@@ -1,0 +1,67 @@
+categories:
+  cs_ai:
+    label: "Computer Science & AI"
+    providers: ["openalex", "crossref", "brave", "local_chroma"]
+    openalex_concept_id: "C41008148"
+    brave_site_filters:
+      - "site:arxiv.org"
+      - "site:aclanthology.org"
+      - "site:github.com"
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.78
+      semantic_bi: 0.82
+
+  biomedical:
+    label: "Biomedical & Life Sciences"
+    providers: ["openalex", "crossref", "brave", "local_chroma"]
+    openalex_concept_id: "C71924100"
+    brave_site_filters:
+      - "site:pubmed.ncbi.nlm.nih.gov"
+      - "site:biorxiv.org"
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.80
+      semantic_bi: 0.83
+
+  business_law:
+    label: "Business, Law & Policy"
+    providers: ["crossref", "brave", "local_chroma"]
+    brave_site_filters:
+      - "site:.gov"
+      - "site:.edu"
+      - "site:ssrn.com"
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.84
+      semantic_bi: 0.85
+
+  humanities:
+    label: "Humanities & Social Sciences"
+    providers: ["openalex", "crossref", "brave", "local_chroma"]
+    brave_site_filters:
+      - "site:.edu"
+      - "site:wikipedia.org"
+      - "site:jstor.org"
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.76
+      semantic_bi: 0.80
+
+  general_web:
+    label: "General Web & News"
+    providers: ["brave", "local_chroma"]
+    brave_site_filters: []
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.78
+      semantic_bi: 0.82
+
+  local_only:
+    label: "Local / Internal Corpus Only"
+    providers: ["local_chroma"]
+    brave_site_filters: []
+    thresholds:
+      exact: 0.98
+      near_verbatim_cross: 0.78
+      semantic_bi: 0.82
